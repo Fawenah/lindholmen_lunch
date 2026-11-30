@@ -17,7 +17,7 @@
       {
         "name": "”Taco Bowl”",
         "category": "VECKANS SPECIAL",
-        "description": "Kryddig nötfärs med ris serveras med massa goda tacogrönsaker, salsa & varm ostsås smaksatt med jalapeños toppas med friterad tortilla",
+        "description": "Kryddig nötfärs med ris serveras med massa goda tacogrönsaker, salsa & varm ostsås smaksatt med jalapeños toppas med friterade nachochips",
         "price": "130 kr",
         "tags": [
           "mexican",
@@ -27,7 +27,7 @@
       {
         "name": "”VEG Taco Bowl”",
         "category": "VECKANS SPECIAL",
-        "description": "Kryddig ”ärtfärs” med ris serveras med massa goda tacogrönsaker, salsa & varm ostsås smaksatt med jalapeños toppas med friterad tortilla",
+        "description": "Kryddig ”ärtfärs” med ris serveras med massa goda tacogrönsaker, salsa & varm ostsås smaksatt med jalapeños toppas med friterad nachochips",
         "price": "130 kr",
         "tags": [
           "mexican",
@@ -36,7 +36,7 @@
         ]
       },
       {
-        "name": "Kooperativets klassiska Köttbullemåndag på kalv med potatispuré, gräddsås, rårörda lingon, pressgurka",
+        "name": "Kooperativets klassiska Köttbullemåndag på kalv med potatispuré smaksatt med lagrad cheddar, gräddsås, rårörda lingon &  pressgurka",
         "category": "KÖTT",
         "description": "",
         "price": "130 kr",
@@ -80,14 +80,13 @@
         ]
       },
       {
-        "name": "Smörstekt Gnocchi med krämig tryffel & svampveloute toppad med vitlöks grillad kycklingfile, rucola & parmesan",
+        "name": "“Souvlaki” Charcoal",
         "category": "VÄRLDEN",
-        "description": "",
+        "description": "grilled farm pork served on pita bread, tangy red cabbage with feta cream, crispy onions, green chili oil, roasted tomatoes, and parsley",
         "price": "130 kr",
         "tags": [
-          "italian",
-          "beef",
-          "chicken"
+          "greek",
+          "pork"
         ]
       },
       {
@@ -377,18 +376,19 @@
       {
         "name": "Pommes Anna",
         "category": "Water",
-        "description": "bakad fisk, blåmusselsås, svartpepparolja, kräm på rostad vitlök och palsternacka, romansallad, krasse, riven lagrad hårdost",
+        "description": "bakad fisk, vitvinssås, svartpepparolja, kräm på rostad vitlök och palsternacka, romansallad, krasse, riven lagrad hårdost",
         "price": "132 kr",
         "tags": [
           "fish",
           "salad",
-          "rootvegetables"
+          "rootvegetables",
+          "drinks"
         ]
       },
       {
         "name": "Grillat kycklinglår med jordnötssås",
         "category": "Fire",
-        "description": "salladslök, koriander –jasminris, syrad gurksallad, limeklyfta & inlagd chili",
+        "description": "koriander –jasminris, syrad gurksallad, limeklyfta & inlagd chili",
         "price": "132 kr",
         "tags": [
           "chicken",
@@ -398,10 +398,9 @@
       {
         "name": "Rimmad bakad fläsksida",
         "category": "Metal",
-        "description": "pumpapuré med ras el hanout -picklad pumpa, rostad pumpa, rostad potatis, smulad fetaost -kryddig fläskssky, dill",
+        "description": "pumpapuré med ras el hanout -picklad pumpa, rostad pumpa, rostad potatis -kryddig fläskssky, dill",
         "price": "132 kr",
         "tags": [
-          "greek",
           "pork",
           "rootvegetables",
           "drinks"
@@ -410,9 +409,11 @@
       {
         "name": "Spicy sichuan noodles",
         "category": "Earth",
-        "description": "shanxinudlar, rå chili, koriander, rostad lök, \"malakryddad\" millow",
+        "description": "shanxinudlar, rå chili, koriander, rostad lök, \"malakryddad\" millow (vegan)",
         "price": "132 kr",
-        "tags": []
+        "tags": [
+          "vegetarian"
+        ]
       }
     ]
   },
