@@ -1,7 +1,7 @@
 {
   "KooperativetScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "Caesarsallad",
@@ -36,14 +36,15 @@
         ]
       },
       {
-        "name": "Kooperativet klassiska Schnitzel på gårdsgris toppat med vispat brynt smör smaksatt med ansjovis serveras med kaprissky samt nyrostade potatisar smaksatt med dill & en klassisk citronklyfta",
+        "name": "Kooperativet klassiska Schnitzel på gårdsgris toppat med vispat brynt smör smaksatt med ansjovis serveras med kaprissky, rostad mandelpotatis smaksatt med dill & en klassisk citronklyfta",
         "category": "KÖTT",
         "description": "",
         "price": "130 kr",
         "tags": [
           "pork",
           "schnitzel",
-          "rootvegetables"
+          "rootvegetables",
+          "nuts_seeds"
         ]
       },
       {
@@ -209,7 +210,7 @@
   },
   "BombayBistroScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "CHICKEN BHUNA",
@@ -273,7 +274,7 @@
   },
   "CuckoosNestScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "",
@@ -373,7 +374,7 @@
   },
   "Uni3WorldOfFoodScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "Pommes Anna",
@@ -419,7 +420,7 @@
   },
   "MissFScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "Lufttorkad skinka/mozzarella/pesto",
@@ -664,7 +665,7 @@
   },
   "BennePastabarScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "SLOW TOMATO",
@@ -772,7 +773,7 @@
   },
   "BistrotScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "Veckans: Röktlax pasta",
@@ -854,7 +855,7 @@
   },
   "OishiiScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "9 bitar",
@@ -1103,7 +1104,7 @@
   },
   "MasalaScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "Varning: Dagens meny kan vara inaktuell",
@@ -1378,7 +1379,7 @@
   },
   "GansuScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "A1 - 12st Dumplings i Biffsoppa (Fläsk)",
@@ -1586,7 +1587,7 @@
   },
   "TheSocialScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "Lunchmeny kommer snart",
@@ -1805,7 +1806,7 @@
   },
   "AlkemistenScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "Vegetarisk lunchmeny",
@@ -1829,7 +1830,7 @@
   },
   "EncounterAsianScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "vanlig 10 bitar",
@@ -2262,7 +2263,7 @@
   },
   "OpheliaScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "Raggmunk med stekt fläsk",
@@ -2298,7 +2299,7 @@
         ]
       },
       {
-        "name": "Sallad - Biff Yakuniki",
+        "name": "Sallad - Biff Yakiniku",
         "category": "",
         "description": "Svartris, grönsallad, strimlad rödkål, sojabönor, koriander, salladslök, picklad gurka, ananas, rostade sesamfrön och valfri dressing",
         "price": "149 kr",

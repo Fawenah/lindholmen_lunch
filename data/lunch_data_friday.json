@@ -1,7 +1,7 @@
 {
   "KooperativetScraper": {
     "day": "friday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "Caesarsallad",
@@ -205,7 +205,7 @@
   },
   "BombayBistroScraper": {
     "day": "friday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "CHICKEN TIKKA",
@@ -272,7 +272,7 @@
   },
   "CuckoosNestScraper": {
     "day": "friday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "",
@@ -372,7 +372,7 @@
   },
   "Uni3WorldOfFoodScraper": {
     "day": "friday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "Saras berömda chili på högrev",
@@ -408,7 +408,7 @@
   },
   "MissFScraper": {
     "day": "friday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "Lufttorkad skinka/mozzarella/pesto",
@@ -653,7 +653,7 @@
   },
   "BennePastabarScraper": {
     "day": "friday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "SLOW TOMATO",
@@ -761,7 +761,7 @@
   },
   "BistrotScraper": {
     "day": "friday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "Veckans: Röktlax pasta",
@@ -828,12 +828,12 @@
         ]
       },
       {
-        "name": "Parmesanstekt fångst",
+        "name": "Halstrad fångst",
         "category": "Lunch",
-        "description": "Fläderhollandaise – semitorkade tomater – Ruccola - Rostad potatis",
+        "description": "Fläderhollandaise – Bakad morot – Ruccola - Rostad potatis",
         "price": "130 kr",
         "tags": [
-          "beef",
+          "fish",
           "rootvegetables"
         ]
       }
@@ -841,7 +841,7 @@
   },
   "OishiiScraper": {
     "day": "friday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "9 bitar",
@@ -1090,7 +1090,7 @@
   },
   "MasalaScraper": {
     "day": "friday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "Varning: Dagens meny kan vara inaktuell",
@@ -1361,7 +1361,7 @@
   },
   "GansuScraper": {
     "day": "friday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "A1 - 12st Dumplings i Biffsoppa (Fläsk)",
@@ -1569,7 +1569,7 @@
   },
   "TheSocialScraper": {
     "day": "friday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "Lunchmeny kommer snart",
@@ -1788,7 +1788,7 @@
   },
   "AlkemistenScraper": {
     "day": "friday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "Vegetarisk lunchmeny",
@@ -1812,7 +1812,7 @@
   },
   "EncounterAsianScraper": {
     "day": "friday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "vanlig 10 bitar",
@@ -2234,7 +2234,7 @@
   },
   "OpheliaScraper": {
     "day": "friday",
-    "last_scraped": "2026-11-30",
+    "last_scraped": "2026-12-02",
     "items": [
       {
         "name": "Indisk lammgryta ”Vindaloo” serveras med ris",
