@@ -1,7 +1,7 @@
 {
   "KooperativetScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-02",
+    "last_scraped": "2026-12-03",
     "items": [
       {
         "name": "Caesarsallad",
@@ -60,23 +60,23 @@
       {
         "name": "Chicken karaage",
         "category": "THAI",
-        "description": "Friterad kyckling kryddad sebbes heliga krydda, servers med smashed cucumber chilimajonnäs samt jasminris & koriander",
+        "description": "Friterad kyckling kryddad med kooperativets hemliga krydda, servers med soja gurka, chilimajonnäs samt jasminris & koriander",
         "price": "130 kr",
         "tags": [
           "thai",
-          "chicken",
-          "burger"
+          "chicken"
         ]
       },
       {
         "name": "Chicken Tikka Masala",
         "category": "INDISK",
-        "description": "Indisk currygryta med kyckling med rostad mandel serveras med mango chutney, basmatiris & koriander och papadum",
+        "description": "Indisk currygryta med kyckling med rostad mandel serveras med mango chutney, basmatiris & koriander och naan",
         "price": "130 kr",
         "tags": [
           "indian",
           "chicken",
           "soup",
+          "bread",
           "nuts_seeds"
         ]
       },
@@ -97,7 +97,7 @@
       {
         "name": "Samosa Tikka Masala",
         "category": "VEGETARISK",
-        "description": "Indisk currygryta med friterade fyllda potatisknyten toppas med rostad mandel serveras med pickelsmajonnäs, basmatiris & koriander och Naan",
+        "description": "Indisk currygryta med friterade fyllda potatisknyten toppas med rostad mandel serveras med pickelsmajonnäs, basmatiris, koriander och Naan",
         "price": "130 kr",
         "tags": [
           "indian",
@@ -208,7 +208,7 @@
   },
   "BombayBistroScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-02",
+    "last_scraped": "2026-12-03",
     "items": [
       {
         "name": "CHICKEN KADHAI",
@@ -272,7 +272,7 @@
   },
   "CuckoosNestScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-02",
+    "last_scraped": "2026-12-03",
     "items": [
       {
         "name": "",
@@ -372,7 +372,7 @@
   },
   "Uni3WorldOfFoodScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-02",
+    "last_scraped": "2026-12-03",
     "items": [
       {
         "name": "Saras berömda chili på högrev",
@@ -416,7 +416,7 @@
   },
   "MissFScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-02",
+    "last_scraped": "2026-12-03",
     "items": [
       {
         "name": "Lufttorkad skinka/mozzarella/pesto",
@@ -661,7 +661,7 @@
   },
   "BennePastabarScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-02",
+    "last_scraped": "2026-12-03",
     "items": [
       {
         "name": "SLOW TOMATO",
@@ -769,7 +769,7 @@
   },
   "BistrotScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-02",
+    "last_scraped": "2026-12-03",
     "items": [
       {
         "name": "Veckans: Röktlax pasta",
@@ -849,7 +849,7 @@
   },
   "OishiiScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-02",
+    "last_scraped": "2026-12-03",
     "items": [
       {
         "name": "9 bitar",
@@ -1098,7 +1098,7 @@
   },
   "MasalaScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-02",
+    "last_scraped": "2026-12-03",
     "items": [
       {
         "name": "Varning: Dagens meny kan vara inaktuell",
@@ -1371,7 +1371,7 @@
   },
   "GansuScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-02",
+    "last_scraped": "2026-12-03",
     "items": [
       {
         "name": "A1 - 12st Dumplings i Biffsoppa (Fläsk)",
@@ -1579,7 +1579,7 @@
   },
   "TheSocialScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-02",
+    "last_scraped": "2026-12-03",
     "items": [
       {
         "name": "Lunchmeny kommer snart",
@@ -1798,7 +1798,7 @@
   },
   "AlkemistenScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-02",
+    "last_scraped": "2026-12-03",
     "items": [
       {
         "name": "Vegetarisk lunchmeny",
@@ -1822,7 +1822,7 @@
   },
   "EncounterAsianScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-02",
+    "last_scraped": "2026-12-03",
     "items": [
       {
         "name": "vanlig 10 bitar",
@@ -2253,7 +2253,7 @@
   },
   "OpheliaScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-02",
+    "last_scraped": "2026-12-03",
     "items": [
       {
         "name": "Helstekt kotlettrad",
