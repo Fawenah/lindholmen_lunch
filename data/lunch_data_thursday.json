@@ -1,7 +1,7 @@
 {
   "KooperativetScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "Caesarsallad",
@@ -15,41 +15,41 @@
         ]
       },
       {
-        "name": "”Taco Bowl”",
+        "name": "Beef and Muchroom Ramen",
         "category": "VECKANS SPECIAL",
-        "description": "Kryddig nötfärs med ris serveras med massa goda tacogrönsaker, salsa & varm ostsås smaksatt med jalapeños toppas med friterade nachochips",
+        "description": "Glasnudlar i smakrik sötsyrlig buljong smaksatt med karamelliserad lök, toppas med nattbakad högrev, smörstekt svamp, sticklök, böngroddar och 63graders ägg samt chili & misoolja",
         "price": "130 kr",
         "tags": [
-          "mexican",
-          "taco"
-        ]
-      },
-      {
-        "name": "”VEG Taco Bowl”",
-        "category": "VECKANS SPECIAL",
-        "description": "Kryddig ”ärtfärs” med ris serveras med massa goda tacogrönsaker, salsa & varm ostsås smaksatt med jalapeños toppas med friterad nachochips",
-        "price": "130 kr",
-        "tags": [
-          "mexican",
-          "vegetarian",
-          "taco"
-        ]
-      },
-      {
-        "name": "Berras Taverna",
-        "category": "KÖTT",
-        "description": "Lammfärsbiffar med tzatziki, rosmarin rostad mandelpotatis & tomatsky",
-        "price": "130 kr",
-        "tags": [
-          "greek",
+          "japanese",
           "beef",
-          "lamb",
-          "rootvegetables",
-          "nuts_seeds"
+          "soup"
         ]
       },
       {
-        "name": "Friterad fisk serveras med rostad klyftpotatis, skagenröra samt citron och örtsallad",
+        "name": "Oumph and Muchroom Ramen",
+        "category": "VECKANS SPECIAL",
+        "description": "Glasnudlar i smakrik sötsyrlig buljong smaksatt med karamelliserad lök, toppas med oumph, smörstekt svamp, sticklök, böngroddar och 63graders ägg samt chili & misoolja",
+        "price": "130 kr",
+        "tags": [
+          "japanese",
+          "vegetarian",
+          "beef",
+          "soup"
+        ]
+      },
+      {
+        "name": "Kalv Wallenbergare med krämig potatispure, rödvinssås smaksatt med bryntsmör & enbär serveras med lingon & gröna ärtor",
+        "category": "KÖTT",
+        "description": "",
+        "price": "130 kr",
+        "tags": [
+          "beef",
+          "rootvegetables",
+          "drinks"
+        ]
+      },
+      {
+        "name": "Västerbottenbakad långa serveras med rostad potatis, dansk remouladsås och örtsallad",
         "category": "FISK",
         "description": "",
         "price": "130 kr",
@@ -60,13 +60,15 @@
         ]
       },
       {
-        "name": "Katsu style",
+        "name": "Sticky chicken",
         "category": "THAI",
-        "description": "kycklingfile panerad i panko och friteras toppas på jasminris med krämigt ägg serveras med Katsusås & koriander",
+        "description": "kyckling i hosinsås med krämigkålsallad serveras med jasminris, koriander & rostade sesamfrön chili 1/5",
         "price": "130 kr",
         "tags": [
           "thai",
-          "chicken"
+          "chicken",
+          "salad",
+          "nuts_seeds"
         ]
       },
       {
@@ -96,16 +98,15 @@
         ]
       },
       {
-        "name": "(Burgaren går att få med halloumi) UMAMIBURGER 2.0",
+        "name": "(Burgaren går att få med halloumi) Tripple cheese burger, Kolgrillad högrevsburgare toppad med cheddar, mozzarella & pepparjack i briochebröd med fermenterad chilimajonnäs, rödlök & krispigsallad serveras med frasiga country fries",
         "category": "VÄRLDEN",
-        "description": "Hamburgare på högrev toppad med cheddarost i briochebröd med tryffelmajonnäs toppas sen med svampduxell smaksatt med soya samt krispigsallad och frasiga parmesanpommes",
+        "description": "",
         "price": "130 kr",
         "tags": [
           "beef",
           "burger",
           "salad",
-          "bread",
-          "rootvegetables"
+          "bread"
         ]
       }
     ]
@@ -208,7 +209,7 @@
   },
   "BombayBistroScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "BUTTER CHICKEN",
@@ -273,7 +274,7 @@
   },
   "CuckoosNestScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "",
@@ -373,7 +374,7 @@
   },
   "Uni3WorldOfFoodScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "Saras berömda chili på högrev",
@@ -408,7 +409,7 @@
   },
   "MissFScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "Lufttorkad skinka/mozzarella/pesto",
@@ -653,7 +654,7 @@
   },
   "BennePastabarScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "SLOW TOMATO",
@@ -761,7 +762,7 @@
   },
   "BistrotScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "Veckans: Röktlax pasta",
@@ -851,7 +852,7 @@
   },
   "OishiiScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "9 bitar",
@@ -1100,7 +1101,7 @@
   },
   "MasalaScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "Varning: Dagens meny kan vara inaktuell",
@@ -1374,7 +1375,7 @@
   },
   "GansuScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "A1 - 12st Dumplings i Biffsoppa (Fläsk)",
@@ -1582,7 +1583,7 @@
   },
   "TheSocialScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "Lunchmeny kommer snart",
@@ -1801,7 +1802,7 @@
   },
   "AlkemistenScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "Vegetarisk lunchmeny",
@@ -1825,7 +1826,7 @@
   },
   "EncounterAsianScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "vanlig 10 bitar",
@@ -2257,7 +2258,7 @@
   },
   "OpheliaScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "Klassisk ärtsoppa med pannkakor, sylt & grädde",
@@ -2269,18 +2270,9 @@
         ]
       },
       {
-        "name": "Vegetarisk Gulasch",
-        "category": "",
-        "description": "Vegetarisk Gulasch med en klick crème fraiche, pannkakor med grädde och sylt.",
-        "price": "139 kr",
-        "tags": [
-          "vegetarian"
-        ]
-      },
-      {
         "name": "Mustig höstgryta",
         "category": "",
-        "description": "Mustig höstgryta med rotfrukter och örter\nserveras med kokt potatis.",
+        "description": "Mustig höstgryta med nötbog,rotfrukter och örter serveras med klyftpotatis.",
         "price": "139 kr",
         "tags": [
           "soup",

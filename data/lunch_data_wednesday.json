@@ -1,7 +1,7 @@
 {
   "KooperativetScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "Caesarsallad",
@@ -15,39 +15,39 @@
         ]
       },
       {
-        "name": "”Taco Bowl”",
+        "name": "Beef and Muchroom Ramen",
         "category": "VECKANS SPECIAL",
-        "description": "Kryddig nötfärs med ris serveras med massa goda tacogrönsaker, salsa & varm ostsås smaksatt med jalapeños toppas med friterade nachochips",
+        "description": "Glasnudlar i smakrik sötsyrlig buljong smaksatt med karamelliserad lök, toppas med nattbakad högrev, smörstekt svamp, sticklök, böngroddar och 63graders ägg samt chili & misoolja",
         "price": "130 kr",
         "tags": [
-          "mexican",
-          "taco"
+          "japanese",
+          "beef",
+          "soup"
         ]
       },
       {
-        "name": "”VEG Taco Bowl”",
+        "name": "Oumph and Muchroom Ramen",
         "category": "VECKANS SPECIAL",
-        "description": "Kryddig ”ärtfärs” med ris serveras med massa goda tacogrönsaker, salsa & varm ostsås smaksatt med jalapeños toppas med friterad nachochips",
+        "description": "Glasnudlar i smakrik sötsyrlig buljong smaksatt med karamelliserad lök, toppas med oumph, smörstekt svamp, sticklök, böngroddar och 63graders ägg samt chili & misoolja",
         "price": "130 kr",
         "tags": [
-          "mexican",
+          "japanese",
           "vegetarian",
-          "taco"
+          "beef",
+          "soup"
         ]
       },
       {
-        "name": "Kooperativets Biffstroganoff med brynta champinjoner toppad med syrad grädde och persilja serveras med krämigt potatismos",
+        "name": "Kooperativets hemmagjorda Pytt Bellman i krämig gräddsås toppad med rikligt med persilja grovmalen svartpeppar & stekt ägg",
         "category": "KÖTT",
         "description": "",
         "price": "130 kr",
         "tags": [
-          "indian",
-          "beef",
-          "rootvegetables"
+          "beef"
         ]
       },
       {
-        "name": "Stekt panerad sejfile serveras med potatismos, rostad grönsaksröra samt citron och örter",
+        "name": "Stekt panerad sejfile serveras med olivkrossad potatis, parmesansås samt citron och örter",
         "category": "FISK",
         "description": "",
         "price": "130 kr",
@@ -58,54 +58,50 @@
         ]
       },
       {
-        "name": "Chicken karaage",
+        "name": "Yakiniku på kyckling i soyasås med Rostade sesamfrön, salladslök och böngroddar serveras med jasminris & koriander",
         "category": "THAI",
-        "description": "Friterad kyckling kryddad med kooperativets hemliga krydda, servers med soja gurka, chilimajonnäs samt jasminris & koriander",
+        "description": "",
         "price": "130 kr",
         "tags": [
           "thai",
-          "chicken"
+          "chicken",
+          "salad",
+          "nuts_seeds"
         ]
       },
       {
-        "name": "Chicken Tikka Masala",
+        "name": "Chicken Mango Balti",
         "category": "INDISK",
-        "description": "Indisk currygryta med kyckling med rostad mandel serveras med mango chutney, basmatiris & koriander och naan",
+        "description": "Indisk Mild currygryta med kyckling & Mango serveras basmatiris serveras med koriander & smörat naanbröd CHILI 2/5",
         "price": "130 kr",
         "tags": [
           "indian",
           "chicken",
           "soup",
-          "bread",
-          "nuts_seeds"
+          "bread"
         ]
       },
       {
-        "name": "Kooperativets club sandwich på kolgrillad kycklingfile i rostat surdegsbröd, tomatsallad, picklad rödlök, bacon, avokadokräm & stekt ägg samt frasiga pommes",
+        "name": "Kooperativets lasagne på nötfärs och färska lasangeplattorn serveras med tomatsallad toppad med parmesan och ruccola",
         "category": "VÄRLDEN",
         "description": "",
         "price": "130 kr",
         "tags": [
-          "beef",
-          "chicken",
-          "pork",
-          "salad",
-          "bread",
-          "rootvegetables"
+          "italian",
+          "pasta",
+          "salad"
         ]
       },
       {
-        "name": "Samosa Tikka Masala",
+        "name": "Kooperativets lasagne på svamp, pumpa, spenat & keso serveras med tomatsallad toppad med parmesan och ruccola",
         "category": "VEGETARISK",
-        "description": "Indisk currygryta med friterade fyllda potatisknyten toppas med rostad mandel serveras med pickelsmajonnäs, basmatiris, koriander och Naan",
+        "description": "",
         "price": "130 kr",
         "tags": [
-          "indian",
+          "italian",
           "vegetarian",
-          "soup",
-          "bread",
-          "rootvegetables",
-          "nuts_seeds"
+          "pasta",
+          "salad"
         ]
       }
     ]
@@ -208,7 +204,7 @@
   },
   "BombayBistroScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "CHICKEN KADHAI",
@@ -272,7 +268,7 @@
   },
   "CuckoosNestScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "",
@@ -372,7 +368,7 @@
   },
   "Uni3WorldOfFoodScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "Saras berömda chili på högrev",
@@ -416,7 +412,7 @@
   },
   "MissFScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "Lufttorkad skinka/mozzarella/pesto",
@@ -661,7 +657,7 @@
   },
   "BennePastabarScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "SLOW TOMATO",
@@ -769,7 +765,7 @@
   },
   "BistrotScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "Veckans: Röktlax pasta",
@@ -849,7 +845,7 @@
   },
   "OishiiScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "9 bitar",
@@ -1098,7 +1094,7 @@
   },
   "MasalaScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "Varning: Dagens meny kan vara inaktuell",
@@ -1371,7 +1367,7 @@
   },
   "GansuScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "A1 - 12st Dumplings i Biffsoppa (Fläsk)",
@@ -1579,7 +1575,7 @@
   },
   "TheSocialScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "Lunchmeny kommer snart",
@@ -1798,7 +1794,7 @@
   },
   "AlkemistenScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "Vegetarisk lunchmeny",
@@ -1822,7 +1818,7 @@
   },
   "EncounterAsianScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "vanlig 10 bitar",
@@ -2253,7 +2249,7 @@
   },
   "OpheliaScraper": {
     "day": "wednesday",
-    "last_scraped": "2026-12-03",
+    "last_scraped": "2026-12-04",
     "items": [
       {
         "name": "Helstekt kotlettrad",
