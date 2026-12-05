@@ -85,4 +85,4 @@ def generate_index_page():
     html = env.get_template("index_template.html").render(available_days=available_days)
     index_path = output_dir / "index.html"
     index_path.write_text(html, encoding="utf-8")
-    print(f"[INFO] Generated daily menu redirect: {index_path}")
+    print(f"[INFO] Generated lunch landing page: {index_path}")

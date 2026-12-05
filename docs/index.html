@@ -8,17 +8,7 @@
     <meta name="google-site-verification" content="iUNSsOQ8Uw21911zTxrbq0FNyaY7uwQu6iq8XffofsA">
     <title>Dagens lunch på Lindholmen</title>
     <meta name="description" content="Dagens lunch från restauranger på Lindholmen – uppdateras dagligen.">
-    <script>
-        const availableDays = ["monday", "tuesday", "wednesday", "thursday", "friday"];
-        const today = new Intl.DateTimeFormat('en-US', {
-            timeZone: 'Europe/Stockholm', weekday: 'long'
-        }).format(new Date()).toLowerCase();
-        // Show the coming Monday on weekends. Keep links usable if a page is missing.
-        const targetDay = availableDays.includes(today) ? today : availableDays[0];
-        if (targetDay) {
-            window.location.replace(`lunch_${targetDay}.html${window.location.search}${window.location.hash}`);
-        }
-    </script>
+    <link rel="canonical" href="https://lindholmenlunch.nu/">
     <style>
         body { font-family: Arial, sans-serif; padding: 20px; }
         nav { display: flex; flex-wrap: wrap; gap: 16px; }
@@ -29,7 +19,9 @@
         <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false" hidden>Mörkt läge</button>
     </div>
     <h1>Dagens lunch på Lindholmen</h1>
-    <p>Öppnar dagens lunchmeny. Du kan också välja en dag:</p>
+    <p>Hitta lunchmenyer från restauranger på Lindholmen i Göteborg. Menyerna uppdateras varje vardag.</p>
+    <p id="today-menu" hidden><a id="today-menu-link">Se dagens lunch</a></p>
+    <p>Välj en dag för att se restaurangernas lunchmenyer:</p>
     <nav aria-label="Veckans lunchmenyer">
         
         <a href="lunch_monday.html">Måndag</a>
@@ -43,5 +35,21 @@
         <a href="lunch_friday.html">Fredag</a>
         
     </nav>
+    <script>
+        const availableDays = ["monday", "tuesday", "wednesday", "thursday", "friday"];
+        const today = new Intl.DateTimeFormat('en-US', {
+            timeZone: 'Europe/Stockholm', weekday: 'long'
+        }).format(new Date()).toLowerCase();
+        // Offer a shortcut without navigating away from the homepage.
+        const targetDay = availableDays.includes(today) ? today : availableDays[0];
+        if (targetDay) {
+            const link = document.getElementById('today-menu-link');
+            link.href = `lunch_${targetDay}.html`;
+            if (targetDay !== today) {
+                link.textContent = `Se ${document.querySelector(`nav a[href="lunch_${targetDay}.html"]`).textContent.toLowerCase()}s lunch`;
+            }
+            document.getElementById('today-menu').hidden = false;
+        }
+    </script>
 </body>
 </html>

@@ -1,7 +1,7 @@
 {
   "KooperativetScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-04",
+    "last_scraped": "2026-12-05",
     "items": [
       {
         "name": "Caesarsallad",
@@ -105,16 +105,18 @@
   },
   "DistrictOneScraper": {
     "day": "monday",
-    "last_scraped": "2026-11-28",
+    "last_scraped": "2026-12-05",
     "items": [
       {
         "name": "Fisk",
         "category": "",
-        "description": "Pocherad torskfile med ägg och persiljesås, serveras med gröna ärtor och kokt potatis.",
+        "description": "Champinjongratinerad koljafile med bacon, vitlök och vitvinssås, serveras med kokt potatis.",
         "price": "135 kr",
         "tags": [
           "fish",
-          "rootvegetables"
+          "pork",
+          "rootvegetables",
+          "drinks"
         ]
       },
       {
@@ -203,7 +205,7 @@
   },
   "BombayBistroScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-04",
+    "last_scraped": "2026-12-05",
     "items": [
       {
         "name": "MÅNDAG",
@@ -274,7 +276,7 @@
   },
   "CuckoosNestScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-04",
+    "last_scraped": "2026-12-05",
     "items": [
       {
         "name": "",
@@ -374,7 +376,7 @@
   },
   "Uni3WorldOfFoodScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-04",
+    "last_scraped": "2026-12-05",
     "items": [
       {
         "name": "Pommes Anna",
@@ -422,7 +424,7 @@
   },
   "MissFScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-04",
+    "last_scraped": "2026-12-05",
     "items": [
       {
         "name": "Lufttorkad skinka/mozzarella/pesto",
@@ -667,7 +669,7 @@
   },
   "BennePastabarScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-04",
+    "last_scraped": "2026-12-05",
     "items": [
       {
         "name": "SLOW TOMATO",
@@ -775,7 +777,7 @@
   },
   "BistrotScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-04",
+    "last_scraped": "2026-12-05",
     "items": [
       {
         "name": "Veckans: Röktlax pasta",
@@ -855,7 +857,7 @@
   },
   "OishiiScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-04",
+    "last_scraped": "2026-12-05",
     "items": [
       {
         "name": "9 bitar",
@@ -1104,7 +1106,7 @@
   },
   "MasalaScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-04",
+    "last_scraped": "2026-12-05",
     "items": [
       {
         "name": "Varning: Dagens meny kan vara inaktuell",
@@ -1376,7 +1378,7 @@
   },
   "GansuScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-04",
+    "last_scraped": "2026-12-05",
     "items": [
       {
         "name": "A1 - 12st Dumplings i Biffsoppa (Fläsk)",
@@ -1584,7 +1586,7 @@
   },
   "TheSocialScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-04",
+    "last_scraped": "2026-12-05",
     "items": [
       {
         "name": "Lunchmeny kommer snart",
@@ -1803,7 +1805,7 @@
   },
   "AlkemistenScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-04",
+    "last_scraped": "2026-12-05",
     "items": [
       {
         "name": "Vegetarisk lunchmeny",
@@ -2247,7 +2249,7 @@
   },
   "OpheliaScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-04",
+    "last_scraped": "2026-12-05",
     "items": [
       {
         "name": "Kycklingfilé i krämig paprikasås",

@@ -9,7 +9,7 @@
 - Scrapes lunch menus from several Lindholmen restaurants using dedicated scrapers.
 - Scrapes up to five restaurants concurrently, with sequential retries per restaurant and shared weekly caching.
 - Stores daily menu data in JSON files under the `data/` directory.
-- Opens today's menu automatically (Stockholm time; Monday on weekends), with links between all weekday menus.
+- Provides a stable homepage with links to all weekday menus and a shortcut to today's lunch (Stockholm time; Monday on weekends), without automatic redirects.
 - Offers a readable dark mode, initially following the device theme and remembering your toggle setting between pages.
 - Modular scraper architecture for easy extension to new restaurants.
 - Includes sample HTML files and test data for development and testing.
