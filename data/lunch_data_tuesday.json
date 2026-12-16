@@ -776,15 +776,16 @@
   },
   "BistrotScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-15",
+    "last_scraped": "2026-12-16",
     "items": [
       {
-        "name": "Veckans: Pytt Bellman",
+        "name": "Veckans: Isterband",
         "category": "Veckans",
-        "description": "Senapsgrädde – Stekt ägg – Rödbetor – Persilja",
+        "description": "Dillstuvad potatis – Rödbetor – Kål & äpplesallad",
         "price": "130 kr",
         "tags": [
-          "beef"
+          "salad",
+          "rootvegetables"
         ]
       },
       {
