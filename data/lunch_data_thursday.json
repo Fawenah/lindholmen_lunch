@@ -205,7 +205,7 @@
   },
   "BombayBistroScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-16",
+    "last_scraped": "2026-12-17",
     "items": [
       {
         "name": "BUTTER CHICKEN",
@@ -269,7 +269,7 @@
   },
   "CuckoosNestScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-16",
+    "last_scraped": "2026-12-17",
     "items": [
       {
         "name": "",
@@ -405,7 +405,7 @@
   },
   "MissFScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-16",
+    "last_scraped": "2026-12-17",
     "items": [
       {
         "name": "Lufttorkad skinka/mozzarella/pesto",
@@ -650,7 +650,7 @@
   },
   "BennePastabarScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-16",
+    "last_scraped": "2026-12-17",
     "items": [
       {
         "name": "SLOW TOMATO",
@@ -848,7 +848,7 @@
   },
   "OishiiScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-16",
+    "last_scraped": "2026-12-17",
     "items": [
       {
         "name": "9 bitar",
@@ -1097,7 +1097,7 @@
   },
   "MasalaScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-16",
+    "last_scraped": "2026-12-17",
     "items": [
       {
         "name": "Varning: Dagens meny kan vara inaktuell",
@@ -1370,7 +1370,7 @@
   },
   "GansuScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-16",
+    "last_scraped": "2026-12-17",
     "items": [
       {
         "name": "A1 - 12st Dumplings i Biffsoppa (Fläsk)",
@@ -1578,7 +1578,7 @@
   },
   "TheSocialScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-16",
+    "last_scraped": "2026-12-17",
     "items": [
       {
         "name": "Lunchmeny kommer snart",
@@ -1797,7 +1797,7 @@
   },
   "AlkemistenScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-16",
+    "last_scraped": "2026-12-17",
     "items": [
       {
         "name": "Vegetarisk lunchmeny",
@@ -1821,7 +1821,7 @@
   },
   "EncounterAsianScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-16",
+    "last_scraped": "2026-12-17",
     "items": [
       {
         "name": "vanlig 10 bitar",
@@ -2253,7 +2253,7 @@
   },
   "OpheliaScraper": {
     "day": "thursday",
-    "last_scraped": "2026-12-16",
+    "last_scraped": "2026-12-17",
     "items": [
       {
         "name": "Teriyakibakad lax",
@@ -2267,12 +2267,13 @@
         ]
       },
       {
-        "name": "Klassisk ärtsoppa med pannkakor, sylt & grädde",
+        "name": "Klassisk ärtsoppa med ostkaka, sylt",
         "category": "",
         "description": "",
         "price": "139 kr",
         "tags": [
-          "soup"
+          "soup",
+          "dessert"
         ]
       },
       {
