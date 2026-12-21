@@ -213,26 +213,23 @@
   },
   "BombayBistroScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-18",
+    "last_scraped": "2026-12-21",
     "items": [
       {
-        "name": "MANGO CHICKEN",
+        "name": "LEMON PEPPER CHICKEN",
         "category": "",
-        "description": "Kycklingryta gjord av mango, ingefära, grädde, lök och tomat.",
+        "description": "Kycklingfile tillagad med citron, svartpepper, koriander och kokos.",
         "price": "129 kr",
         "tags": [
-          "chicken",
-          "soup"
+          "chicken"
         ]
       },
       {
-        "name": "BEEF MADRAS",
+        "name": "BHURANI BEEF CURRY",
         "category": "",
-        "description": "Oxköttgryta med en doft av senapsfrön, fänkål, curryblad och kokos",
+        "description": "Oxkött i en kryddig currysås som består av roasted vitlök, tomat, lök, ingefära och grön chili.",
         "price": "129 kr",
-        "tags": [
-          "soup"
-        ]
+        "tags": []
       },
       {
         "name": "TIKKA MASALA",
@@ -276,65 +273,47 @@
   },
   "CuckoosNestScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-18",
+    "last_scraped": "2026-12-21",
     "items": [
       {
         "name": "",
         "category": "",
-        "description": "Kycklingschnitzel serveras med paprikarostad klyftpotatis, bellaverde broccoli och saffransaioli",
+        "description": "--",
         "price": "",
-        "tags": [
-          "chicken",
-          "schnitzel",
-          "rootvegetables"
-        ]
+        "tags": []
       },
       {
         "name": "",
         "category": "",
-        "description": "lax serveras med potatispuré, grönkål- & äppelsallad och apelsinsås",
+        "description": "--",
         "price": "",
-        "tags": [
-          "fish",
-          "salad",
-          "rootvegetables"
-        ]
+        "tags": []
       },
       {
         "name": "",
         "category": "",
-        "description": "Senapsglaserad kycklingfilé serveras med ris, sojabönor, tranbär och saffranssås",
+        "description": "--",
         "price": "",
-        "tags": [
-          "vegetarian",
-          "chicken"
-        ]
+        "tags": []
       },
       {
         "name": "",
         "category": "",
-        "description": "kolja serveras med potatispuré karameliserad lök med svartkål och citronsaffranssås",
+        "description": "--",
         "price": "",
-        "tags": [
-          "fish",
-          "rootvegetables"
-        ]
+        "tags": []
       },
       {
         "name": "",
         "category": "",
-        "description": "lammfärsbiffar serveras med rostad potatis, brysselkål, lingonsylt och timjansås",
+        "description": "--",
         "price": "",
-        "tags": [
-          "beef",
-          "lamb",
-          "rootvegetables"
-        ]
+        "tags": []
       },
       {
         "name": "",
         "category": "VEG",
-        "description": "Griljerad halloumi serveras med rostade rotfrukter, grönkålskrisp och saffranskräm",
+        "description": "--",
         "price": "195 kr",
         "tags": [
           "vegetarian"
@@ -377,53 +356,27 @@
   },
   "Uni3WorldOfFoodScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-05",
+    "last_scraped": "2026-12-21",
     "items": [
       {
-        "name": "Pommes Anna",
-        "category": "Water",
-        "description": "bakad fisk, blåmusselsås, svartpepparolja, kräm på rostad vitlök och palsternacka, romansallad, krasse, riven lagrad hårdost",
+        "name": "Grillad kycklinglår",
+        "category": "Metal",
+        "description": "rostad potatis, chimichurri, pepparmajonnäs Earth: Pokebowl, marinerad tonfisk, chilimajonnäs, rainbow greens, limevinägrett, jordnöt (veg option: tofu) Poke bowl, marinated tuna, chili mayonnaise, rainbow greens, lime vinegrette, peanuts (veg option: tofu)",
         "price": "132 kr",
         "tags": [
+          "vegetarian",
+          "chicken",
           "fish",
           "salad",
-          "rootvegetables"
-        ]
-      },
-      {
-        "name": "Grillat kycklinglår med jordnötssås",
-        "category": "Fire",
-        "description": "salladslök, koriander –jasminris, syrad gurksallad, limeklyfta & inlagd chili",
-        "price": "132 kr",
-        "tags": [
-          "chicken",
-          "salad"
-        ]
-      },
-      {
-        "name": "Rimmad bakad fläsksida",
-        "category": "Metal",
-        "description": "pumpapuré med ras el hanout -picklad pumpa, rostad pumpa, rostad potatis, smulad fetaost -kryddig fläskssky, dill",
-        "price": "132 kr",
-        "tags": [
-          "greek",
-          "pork",
           "rootvegetables",
           "drinks"
         ]
-      },
-      {
-        "name": "Spicy sichuan noodles",
-        "category": "Earth",
-        "description": "shanxinudlar, rå chili, koriander, rostad lök, \"malakryddad\" millow",
-        "price": "132 kr",
-        "tags": []
       }
     ]
   },
   "MissFScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-18",
+    "last_scraped": "2026-12-21",
     "items": [
       {
         "name": "Lufttorkad skinka/mozzarella/pesto",
@@ -668,7 +621,7 @@
   },
   "BennePastabarScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-18",
+    "last_scraped": "2026-12-21",
     "items": [
       {
         "name": "SLOW TOMATO",
@@ -856,7 +809,7 @@
   },
   "OishiiScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-18",
+    "last_scraped": "2026-12-21",
     "items": [
       {
         "name": "9 bitar",
@@ -1105,7 +1058,7 @@
   },
   "MasalaScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-18",
+    "last_scraped": "2026-12-21",
     "items": [
       {
         "name": "Varning: Dagens meny kan vara inaktuell",
@@ -1115,35 +1068,32 @@
         "tags": []
       },
       {
-        "name": "CHICKEN SHAHI KORMA",
+        "name": "JARDALO MURG",
         "category": "",
-        "description": "Krämig kyckingfilégryta med malda pistage och cashewnötter.",
+        "description": "Kycklingfilé med aprikos, kanel, chili, lök, ingefära och currysås.",
         "price": "119 kr, takeaway 114 kr",
         "tags": [
           "indian",
-          "chicken",
-          "soup",
-          "nuts_seeds"
+          "chicken"
         ]
       },
       {
-        "name": "LAMB CHANA BOTI",
+        "name": "LAMB KADHAI",
         "category": "",
-        "description": "Lämmrätt med kikärtor, tomat, färsk koriander, mynta och lime",
+        "description": "Lammrostbiff lagad med lök, ingefära, peppar, chili och koriander.",
         "price": "119 kr, takeaway 114 kr",
         "tags": [
-          "vegetarian",
+          "beef",
           "lamb"
         ]
       },
       {
-        "name": "RAMA ALOO",
+        "name": "MUTTER PANEER",
         "category": "",
-        "description": "Kidneybönor och potatis i indisk currysås. Garnerad med friterad lök.",
+        "description": "Hemlagad indisk färskost i krämig sås av lök, tomat och gröna ärtor.",
         "price": "119 kr, takeaway 114 kr",
         "tags": [
-          "vegetarian",
-          "rootvegetables"
+          "indian"
         ]
       },
       {
@@ -1380,7 +1330,7 @@
   },
   "GansuScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-18",
+    "last_scraped": "2026-12-21",
     "items": [
       {
         "name": "A1 - 12st Dumplings i Biffsoppa (Fläsk)",
@@ -1588,7 +1538,7 @@
   },
   "TheSocialScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-18",
+    "last_scraped": "2026-12-21",
     "items": [
       {
         "name": "Lunchmeny kommer snart",
@@ -1807,7 +1757,7 @@
   },
   "AlkemistenScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-18",
+    "last_scraped": "2026-12-21",
     "items": [
       {
         "name": "Vegetarisk lunchmeny",
@@ -1831,7 +1781,7 @@
   },
   "EncounterAsianScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-18",
+    "last_scraped": "2026-12-21",
     "items": [
       {
         "name": "vanlig 10 bitar",
@@ -2264,7 +2214,7 @@
   },
   "OpheliaScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-18",
+    "last_scraped": "2026-12-21",
     "items": [
       {
         "name": "Pannbiff med stekt lök och gräddsås",

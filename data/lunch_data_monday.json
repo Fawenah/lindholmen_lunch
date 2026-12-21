@@ -204,28 +204,29 @@
   },
   "BombayBistroScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-18",
+    "last_scraped": "2026-12-21",
     "items": [
       {
-        "name": "MURGH PAPADOM",
+        "name": "METHI MALAI",
         "category": "",
-        "description": "Kycklingfilé tillagad i en mild och krämig så som består av papadom lök, tomat, vitlök och bockhornsklöver.",
+        "description": "Kycklinggryta tillagad med bockhornsklöver, fänkålsfrön, korianderfrön, tomat och grädde.",
         "price": "129 kr",
         "tags": [
           "indian",
           "chicken",
-          "bread"
+          "soup"
         ]
       },
       {
-        "name": "LAMM PUNJABI",
+        "name": "LAMM VINDALOO",
         "category": "",
-        "description": "Lammköttgryta med smakrik sås med tomat, koriander och grönsaker.",
+        "description": "Lammköttgryta gjord av ingefära, kanel, röd chili, brun socker, curryblad och rödvin.",
         "price": "129 kr",
         "tags": [
           "indian",
           "lamb",
-          "soup"
+          "soup",
+          "drinks"
         ]
       },
       {
@@ -270,65 +271,47 @@
   },
   "CuckoosNestScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-18",
+    "last_scraped": "2026-12-21",
     "items": [
       {
         "name": "",
         "category": "",
-        "description": "Kycklingschnitzel serveras med paprikarostad klyftpotatis, bellaverde broccoli och saffransaioli",
+        "description": "--",
         "price": "",
-        "tags": [
-          "chicken",
-          "schnitzel",
-          "rootvegetables"
-        ]
+        "tags": []
       },
       {
         "name": "",
         "category": "",
-        "description": "lax serveras med potatispuré, grönkål- & äppelsallad och apelsinsås",
+        "description": "--",
         "price": "",
-        "tags": [
-          "fish",
-          "salad",
-          "rootvegetables"
-        ]
+        "tags": []
       },
       {
         "name": "",
         "category": "",
-        "description": "Senapsglaserad kycklingfilé serveras med ris, sojabönor, tranbär och saffranssås",
+        "description": "--",
         "price": "",
-        "tags": [
-          "vegetarian",
-          "chicken"
-        ]
+        "tags": []
       },
       {
         "name": "",
         "category": "",
-        "description": "kolja serveras med potatispuré karameliserad lök med svartkål och citronsaffranssås",
+        "description": "--",
         "price": "",
-        "tags": [
-          "fish",
-          "rootvegetables"
-        ]
+        "tags": []
       },
       {
         "name": "",
         "category": "",
-        "description": "lammfärsbiffar serveras med rostad potatis, brysselkål, lingonsylt och timjansås",
+        "description": "--",
         "price": "",
-        "tags": [
-          "beef",
-          "lamb",
-          "rootvegetables"
-        ]
+        "tags": []
       },
       {
         "name": "",
         "category": "VEG",
-        "description": "Griljerad halloumi serveras med rostade rotfrukter, grönkålskrisp och saffranskräm",
+        "description": "--",
         "price": "195 kr",
         "tags": [
           "vegetarian"
@@ -371,55 +354,27 @@
   },
   "Uni3WorldOfFoodScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-05",
+    "last_scraped": "2026-12-21",
     "items": [
       {
-        "name": "Pommes Anna",
-        "category": "Water",
-        "description": "bakad fisk, vitvinssås, svartpepparolja, kräm på rostad vitlök och palsternacka, romansallad, krasse, riven lagrad hårdost",
+        "name": "Grillad kycklinglår",
+        "category": "Metal",
+        "description": "rostad potatis, chimichurri, pepparmajonnäs Earth: Pokebowl, marinerad tonfisk, chilimajonnäs, rainbow greens, limevinägrett, jordnöt (veg option: tofu) Poke bowl, marinated tuna, chili mayonnaise, rainbow greens, lime vinegrette, peanuts (veg option: tofu)",
         "price": "132 kr",
         "tags": [
+          "vegetarian",
+          "chicken",
           "fish",
           "salad",
           "rootvegetables",
           "drinks"
-        ]
-      },
-      {
-        "name": "Grillat kycklinglår med jordnötssås",
-        "category": "Fire",
-        "description": "koriander –jasminris, syrad gurksallad, limeklyfta & inlagd chili",
-        "price": "132 kr",
-        "tags": [
-          "chicken",
-          "salad"
-        ]
-      },
-      {
-        "name": "Rimmad bakad fläsksida",
-        "category": "Metal",
-        "description": "pumpapuré med ras el hanout -picklad pumpa, rostad pumpa, rostad potatis -kryddig fläskssky, dill",
-        "price": "132 kr",
-        "tags": [
-          "pork",
-          "rootvegetables",
-          "drinks"
-        ]
-      },
-      {
-        "name": "Spicy sichuan noodles",
-        "category": "Earth",
-        "description": "shanxinudlar, rå chili, koriander, rostad lök, \"malakryddad\" millow (vegan)",
-        "price": "132 kr",
-        "tags": [
-          "vegetarian"
         ]
       }
     ]
   },
   "MissFScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-18",
+    "last_scraped": "2026-12-21",
     "items": [
       {
         "name": "Lufttorkad skinka/mozzarella/pesto",
@@ -664,7 +619,7 @@
   },
   "BennePastabarScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-18",
+    "last_scraped": "2026-12-21",
     "items": [
       {
         "name": "SLOW TOMATO",
@@ -853,7 +808,7 @@
   },
   "OishiiScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-18",
+    "last_scraped": "2026-12-21",
     "items": [
       {
         "name": "9 bitar",
@@ -1102,7 +1057,7 @@
   },
   "MasalaScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-18",
+    "last_scraped": "2026-12-21",
     "items": [
       {
         "name": "Varning: Dagens meny kan vara inaktuell",
@@ -1112,35 +1067,32 @@
         "tags": []
       },
       {
-        "name": "CHICKEN PATIALA",
+        "name": "CHICKEN MURG MANGO",
         "category": "",
-        "description": "Tandoorigrilad kycklingfilé med lök, tomat, ingefära och mandeloch cashewnötsås.",
+        "description": "Kycklingfilé med färsk koriander, mynta, grön Chil, kokosmjölk och mangopuré.",
         "price": "119 kr, takeaway 114 kr",
         "tags": [
-          "indian",
           "chicken",
-          "nuts_seeds"
-        ]
-      },
-      {
-        "name": "LAMB VINDALOO",
-        "category": "",
-        "description": "Eldig lammrätt från Goa med palmviniger, nejlikor och piri-piri masala.",
-        "price": "119 kr, takeaway 114 kr",
-        "tags": [
-          "indian",
-          "lamb",
           "drinks"
         ]
       },
       {
-        "name": "VEG KADHAI",
+        "name": "LAMB PUNJABI CURRY",
         "category": "",
-        "description": "Nordindisk vegetarisk rätt med zucchini, potatis, lök, ingefära, peppar, chili och koriander.",
+        "description": "En populär lammrätt i en sås av lök, tomat, paprika, ingefära, koriander och grön chili.",
         "price": "119 kr, takeaway 114 kr",
         "tags": [
-          "vegetarian",
-          "rootvegetables"
+          "indian",
+          "lamb"
+        ]
+      },
+      {
+        "name": "BAINGAN MIRCH MASALA",
+        "category": "",
+        "description": "En traditionell maträtt med aubergine, paprika, tomat, kryddor, örter och koriander.",
+        "price": "119 kr, takeaway 114 kr",
+        "tags": [
+          "indian"
         ]
       },
       {
@@ -1377,7 +1329,7 @@
   },
   "GansuScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-18",
+    "last_scraped": "2026-12-21",
     "items": [
       {
         "name": "A1 - 12st Dumplings i Biffsoppa (Fläsk)",
@@ -1585,7 +1537,7 @@
   },
   "TheSocialScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-18",
+    "last_scraped": "2026-12-21",
     "items": [
       {
         "name": "Lunchmeny kommer snart",
@@ -1804,7 +1756,7 @@
   },
   "AlkemistenScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-18",
+    "last_scraped": "2026-12-21",
     "items": [
       {
         "name": "Vegetarisk lunchmeny",
@@ -1828,7 +1780,7 @@
   },
   "EncounterAsianScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-18",
+    "last_scraped": "2026-12-21",
     "items": [
       {
         "name": "vanlig 10 bitar",
@@ -2248,26 +2200,26 @@
   },
   "OpheliaScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-18",
+    "last_scraped": "2026-12-21",
     "items": [
       {
-        "name": "Butterchicken med kycklingfilé",
+        "name": "Klassisk laxpudding",
         "category": "",
-        "description": "Krämig och mild indisk kycklinggryta i en len tomat-, smör- och gräddsås. Serveras med basmatiris och koriander.",
-        "price": "139 kr",
-        "tags": [
-          "chicken",
-          "soup"
-        ]
-      },
-      {
-        "name": "Klassisk fiskgratäng med lax",
-        "category": "",
-        "description": "Serveras med stompad potatis, dill och citron.",
+        "description": "Serveras med skirat smör & haricots verts.",
         "price": "139 kr",
         "tags": [
           "fish",
-          "rootvegetables"
+          "dessert"
+        ]
+      },
+      {
+        "name": "Teriyaki och sesamglaserad lax",
+        "category": "",
+        "description": "Serveras med ris och haricots verts & dillsås.",
+        "price": "139 kr",
+        "tags": [
+          "japanese",
+          "fish"
         ]
       },
       {
