@@ -31,7 +31,28 @@ class KooperativetScraper(LunchScraper):
             "monday": "måndag", "tuesday": "tisdag", "wednesday": "onsdag",
             "thursday": "torsdag", "friday": "fredag",
         }
+        # Accordion panels include the complete menu even while collapsed.
+        panels = {}
+        for panel in self.soup.select("[data-day]"):
+            label = panel.select_one(".day-name")
+            if label:
+                panels[label.get_text(strip=True).lower()] = panel
+
         for day, swedish_day in weekdays.items():
+            panel = panels.get(swedish_day)
+            if panel is not None:
+                items = []
+                for group in panel.select(".dish-group"):
+                    heading = group.select_one(".dish-cat")
+                    category = heading.get_text(strip=True) if heading else None
+                    for paragraph in group.select(".dish-rt p"):
+                        item = self._parse_item(paragraph.get_text(" ", strip=True), category)
+                        if item:
+                            items.append(item)
+                if items:
+                    self._menus[day] = DailyMenu(day=day, items=items)
+                continue
+
             section = self.soup.find("div", {"id": day})
             if not section:
                 # Some menus no longer have a weekday ID. Both menu columns
@@ -58,20 +79,22 @@ class KooperativetScraper(LunchScraper):
                     current_category = strong.get_text(strip=True).strip(" :")
                     strong.extract()
 
-                text = p.get_text(" ", strip=True)
-                if text:
-                    # Try to split into name + description if a separator exists
-                    if "-" in text:
-                        name, desc = map(str.strip, text.split("-", 1))
-                        items.append(MenuItem(name=name, description=desc, price=self._PRICE, category=current_category))
-                    elif "–" in text:
-                        name, desc = map(str.strip, text.split("–", 1))
-                        items.append(MenuItem(name=name, description=desc, price=self._PRICE, category=current_category))
-                    else:
-                        items.append(MenuItem(name=text, price=self._PRICE, category=current_category))
+                item = self._parse_item(p.get_text(" ", strip=True), current_category)
+                if item:
+                    items.append(item)
 
             if items:
                 self._menus[day] = DailyMenu(day=day, items=items)
+
+    def _parse_item(self, text: str, category: Optional[str]) -> Optional[MenuItem]:
+        text = re.sub(r"[\u200b-\u200d\ufeff]", "", text).strip()
+        if not text:
+            return None
+        for separator in ("-", "–"):
+            if separator in text:
+                name, description = map(str.strip, text.split(separator, 1))
+                return MenuItem(name=name, description=description, price=self._PRICE, category=category)
+        return MenuItem(name=text, price=self._PRICE, category=category)
 
     def get_menu_for_day(self, day: str) -> Optional[DailyMenu]:
         return self._menus.get(day.lower())

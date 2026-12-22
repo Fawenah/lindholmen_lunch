@@ -1,11 +1,11 @@
 {
   "KooperativetScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-09",
+    "last_scraped": "2026-12-22",
     "items": [
       {
         "name": "Caesarsallad",
-        "category": "SALLADER",
+        "category": "Sallader",
         "description": "romansallad toppad med kyckling & bacon, serveras med caesardressing, riven grana padano, sardeller samt krutonger",
         "price": "130 kr",
         "tags": [
@@ -15,31 +15,29 @@
         ]
       },
       {
-        "name": "Beef and Mushroom Ramen",
-        "category": "VECKANS SPECIAL",
-        "description": "Glasnudlar i smakrik sötsyrlig buljong smaksatt med karamelliserad lök, toppas med nattbakad högrev, smörstekt svamp, sticklök, böngroddar och 63graders ägg samt chili & misoolja",
+        "name": "Västkust Caesarsallad",
+        "category": "Veckans Special",
+        "description": "romansallad toppad med räkor & rökt lax serveras med caesardressing, riven grana padano, sardeller samt krutonger",
         "price": "130 kr",
         "tags": [
-          "japanese",
-          "beef",
-          "soup"
+          "fish",
+          "seafood",
+          "salad"
         ]
       },
       {
-        "name": "Oumph and Mushroom Ramen",
-        "category": "VECKANS SPECIAL",
-        "description": "Glasnudlar i smakrik sötsyrlig buljong smaksatt med karamelliserad lök, toppas med oumph, smörstekt svamp, sticklök, böngroddar och 63graders ägg samt chili & misoolja",
+        "name": "VEG Caesarsallad",
+        "category": "Veckans Special",
+        "description": "romansallad toppad med friterad haloumi och grillade grönsaker serveras med caesardressing, riven grana padano samt krutonger",
         "price": "130 kr",
         "tags": [
-          "japanese",
           "vegetarian",
-          "beef",
-          "soup"
+          "salad"
         ]
       },
       {
-        "name": "Kooperativets klassiska Köttbullemåndag på nötfärs med potatispuré, kantarellsås, rårörda lingon & saltgurka",
-        "category": "KÖTT",
+        "name": "Kooperativets klassiska Köttbulle måndag serveras med potatispuré, gräddsås, rårörda lingon & pressgurka",
+        "category": "Kött",
         "description": "",
         "price": "130 kr",
         "tags": [
@@ -47,41 +45,19 @@
         ]
       },
       {
-        "name": "Skinnhalstrad kolja serveras med potatis & jordärtskockspure, brynt smör, champinjoner, citron och örter",
-        "category": "FISK",
+        "name": "Pocherad torsk serveras med potatispuré, blåmusselsås, gröna ärtor och örtsallad",
+        "category": "Fisk",
         "description": "",
         "price": "130 kr",
         "tags": [
           "fish",
+          "salad",
           "rootvegetables"
         ]
       },
       {
-        "name": "Chicken green curry",
-        "category": "THAI",
-        "description": "wokad kyckling med grönsaker i gröncurry med kokosmjölk serveras med jasminris & koriander",
-        "price": "130 kr",
-        "tags": [
-          "thai",
-          "chicken",
-          "drinks"
-        ]
-      },
-      {
-        "name": "Murgh Masala",
-        "category": "INDISK",
-        "description": "indisk gryta med kyckling serveras med basmatiris, mangochutney, smörat naan & koriander",
-        "price": "130 kr",
-        "tags": [
-          "indian",
-          "chicken",
-          "soup",
-          "bread"
-        ]
-      },
-      {
-        "name": "Vedeldad kycklingfilé med parmesanpotatis, örtaioli & rödvinssås",
-        "category": "VÄRLDEN",
+        "name": "Vedeldad kycklingfile med parmesanpotatis, örtaioli & rödvinssås",
+        "category": "Världen",
         "description": "",
         "price": "130 kr",
         "tags": [
@@ -91,20 +67,43 @@
         ]
       },
       {
-        "name": "Quorn green curry",
-        "category": "VEGETARISK",
-        "description": "wokad quorn med grönsaker i gröncurry med kokosmjölk serveras med jasminris & koriander        CHILI 2/5",
+        "name": "Chicken cashew",
+        "category": "East Asia",
+        "description": "wokad kyckling med grönsaker i ostronsås med cashewnötter serveras med jasminris & koriander",
+        "price": "130 kr",
+        "tags": [
+          "chicken",
+          "nuts_seeds"
+        ]
+      },
+      {
+        "name": "Chicken Tikka Masala",
+        "category": "Indiskt",
+        "description": "Indisk currygryta med kyckling med rostad mandel serveras med mango chutney, basmatiris & koriander och Naan",
+        "price": "130 kr",
+        "tags": [
+          "indian",
+          "chicken",
+          "soup",
+          "bread",
+          "nuts_seeds"
+        ]
+      },
+      {
+        "name": "Vegetarisk Quorn cashew",
+        "category": "Vegetarisk",
+        "description": "wokad quorn med grönsaker i soyasås med cashewnötter serveras med jasminris & koriander",
         "price": "130 kr",
         "tags": [
           "vegetarian",
-          "drinks"
+          "nuts_seeds"
         ]
       }
     ]
   },
   "DistrictOneScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-05",
+    "last_scraped": "2026-12-22",
     "items": [
       {
         "name": "Fisk",
@@ -204,7 +203,7 @@
   },
   "BombayBistroScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-21",
+    "last_scraped": "2026-12-22",
     "items": [
       {
         "name": "METHI MALAI",
@@ -271,7 +270,7 @@
   },
   "CuckoosNestScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-21",
+    "last_scraped": "2026-12-22",
     "items": [
       {
         "name": "",
@@ -354,7 +353,7 @@
   },
   "Uni3WorldOfFoodScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-21",
+    "last_scraped": "2026-12-22",
     "items": [
       {
         "name": "Grillad kycklinglår",
@@ -374,7 +373,7 @@
   },
   "MissFScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-21",
+    "last_scraped": "2026-12-22",
     "items": [
       {
         "name": "Lufttorkad skinka/mozzarella/pesto",
@@ -619,7 +618,7 @@
   },
   "BennePastabarScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-21",
+    "last_scraped": "2026-12-22",
     "items": [
       {
         "name": "SLOW TOMATO",
@@ -727,46 +726,27 @@
   },
   "BistrotScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-18",
+    "last_scraped": "2026-12-22",
     "items": [
       {
-        "name": "Veckans: Isterband",
+        "name": "Veckans: Fläskfilé pasta",
         "category": "Veckans",
-        "description": "Dillstuvad potatis – Rödbetor – Kål & äpplesallad",
+        "description": "Ostsås – Grönsaker – Tortiglioni – Grana padano – Rucola",
         "price": "130 kr",
         "tags": [
-          "salad",
-          "rootvegetables"
+          "italian",
+          "pork",
+          "pasta",
+          "drinks"
         ]
       },
       {
-        "name": "Vegetarisk Mån-tis:Röd curry",
+        "name": "Vegetarisk Mån-Tis: Tortellini",
         "category": "Veckans",
-        "description": "Tofu – Wokade grönsaker – Jasminris – Koriander",
+        "description": "Ostsås – Grönsaker – Grana padano – Rucola",
         "price": "130 kr",
         "tags": [
           "vegetarian"
-        ]
-      },
-      {
-        "name": "Vegetarisk Ons-Tor: Bönchili",
-        "category": "Veckans",
-        "description": "Guacamole – Nachos – Jasminris – Koriander",
-        "price": "130 kr",
-        "tags": [
-          "mexican",
-          "vegetarian",
-          "taco"
-        ]
-      },
-      {
-        "name": "Vegetarisk: Fre: Pannoumiburgare",
-        "category": "Veckans",
-        "description": "",
-        "price": "130 kr",
-        "tags": [
-          "vegetarian",
-          "burger"
         ]
       },
       {
@@ -782,33 +762,30 @@
         ]
       },
       {
-        "name": "Nötfärsbiff med fetaost",
+        "name": "Kalvfärsbiff",
         "category": "Lunch",
-        "description": "Tzatziki – Soltorkad tomat & rucolasallad – Rostad Amandine potatis",
+        "description": "Gräddsås – Sirapssauterad Kål – Lingon – Potatispuré",
         "price": "130 kr",
         "tags": [
-          "greek",
           "beef",
-          "salad",
           "rootvegetables"
         ]
       },
       {
-        "name": "Pocherad Kolja",
+        "name": "Pocherad fångst",
         "category": "Lunch",
-        "description": "Räkor – Ägg – Pepparrot – Brynt smör – Kokt potatis",
+        "description": "Bakad morot – Vitvinssås – Dillslungad Amandinepotatis",
         "price": "130 kr",
         "tags": [
-          "fish",
-          "seafood",
-          "rootvegetables"
+          "rootvegetables",
+          "drinks"
         ]
       }
     ]
   },
   "OishiiScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-21",
+    "last_scraped": "2026-12-22",
     "items": [
       {
         "name": "9 bitar",
@@ -1057,7 +1034,7 @@
   },
   "MasalaScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-21",
+    "last_scraped": "2026-12-22",
     "items": [
       {
         "name": "Varning: Dagens meny kan vara inaktuell",
@@ -1329,7 +1306,7 @@
   },
   "GansuScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-21",
+    "last_scraped": "2026-12-22",
     "items": [
       {
         "name": "A1 - 12st Dumplings i Biffsoppa (Fläsk)",
@@ -1537,7 +1514,7 @@
   },
   "TheSocialScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-21",
+    "last_scraped": "2026-12-22",
     "items": [
       {
         "name": "Lunchmeny kommer snart",
@@ -1756,7 +1733,7 @@
   },
   "AlkemistenScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-21",
+    "last_scraped": "2026-12-22",
     "items": [
       {
         "name": "Vegetarisk lunchmeny",
@@ -2200,7 +2177,7 @@
   },
   "OpheliaScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-21",
+    "last_scraped": "2026-12-22",
     "items": [
       {
         "name": "Klassisk laxpudding",
