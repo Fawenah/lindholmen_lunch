@@ -1,7 +1,7 @@
 {
   "KooperativetScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-25",
+    "last_scraped": "2026-12-28",
     "items": [
       {
         "name": "Caesarsallad",
@@ -36,50 +36,51 @@
         ]
       },
       {
-        "name": "Kooperativets klassiska Köttbulle måndag serveras med potatispuré, gräddsås, rårörda lingon & pressgurka",
+        "name": "Viltpannbiff med potatispuré, svampgräddsås, rårörda lingon & saltgurka",
         "category": "Kött",
         "description": "",
         "price": "130 kr",
         "tags": [
+          "beef",
           "rootvegetables"
         ]
       },
       {
-        "name": "Pocherad torsk serveras med potatispuré, blåmusselsås, gröna ärtor och örtsallad",
+        "name": "Stekt panerad sejfile serveras med potatismos, romsås, brynt smör samt citron och örter",
         "category": "Fisk",
         "description": "",
         "price": "130 kr",
         "tags": [
+          "beef",
           "fish",
-          "salad",
           "rootvegetables"
         ]
       },
       {
-        "name": "Vedeldad kycklingfile med parmesanpotatis, örtaioli & rödvinssås",
+        "name": "STÄNGT",
         "category": "Världen",
         "description": "",
         "price": "130 kr",
-        "tags": [
-          "chicken",
-          "rootvegetables",
-          "drinks"
-        ]
+        "tags": []
       },
       {
-        "name": "Chicken cashew",
+        "name": "STÄNGT",
         "category": "East Asia",
-        "description": "wokad kyckling med grönsaker i ostronsås med cashewnötter serveras med jasminris & koriander",
+        "description": "",
         "price": "130 kr",
-        "tags": [
-          "chicken",
-          "nuts_seeds"
-        ]
+        "tags": []
       },
       {
-        "name": "Chicken Tikka Masala",
+        "name": "Indisk",
         "category": "Indiskt",
-        "description": "Indisk currygryta med kyckling med rostad mandel serveras med mango chutney, basmatiris & koriander och Naan",
+        "description": "",
+        "price": "130 kr",
+        "tags": []
+      },
+      {
+        "name": "Kooperativetsklassiska Butter Chicken",
+        "category": "Indiskt",
+        "description": "indisk gryta med majskyckling serveras med rostad mandel, koriander, Naan samt feffakräm chili 1/5",
         "price": "130 kr",
         "tags": [
           "indian",
@@ -90,12 +91,15 @@
         ]
       },
       {
-        "name": "Vegetarisk Quorn cashew",
+        "name": "Kooperativets klassiska Butter Halloumi",
         "category": "Vegetarisk",
-        "description": "wokad quorn med grönsaker i soyasås med cashewnötter serveras med jasminris & koriander",
+        "description": "indisk gryta med friterad halloumi serveras med rostad mandel, koriander, Naan samt feffakräm 1/5",
         "price": "130 kr",
         "tags": [
+          "indian",
           "vegetarian",
+          "soup",
+          "bread",
           "nuts_seeds"
         ]
       }
@@ -203,29 +207,33 @@
   },
   "BombayBistroScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-25",
+    "last_scraped": "2026-12-28",
     "items": [
       {
-        "name": "METHI MALAI",
+        "name": "MÅNDAG",
         "category": "",
-        "description": "Kycklinggryta tillagad med bockhornsklöver, fänkålsfrön, korianderfrön, tomat och grädde.",
+        "description": "MÅNDAG",
+        "price": "129 kr",
+        "tags": []
+      },
+      {
+        "name": "PALAK MURGH",
+        "category": "",
+        "description": "Kycklinggryta tillagad med spent, bockhornsklöver och vitlök.",
         "price": "129 kr",
         "tags": [
-          "indian",
           "chicken",
           "soup"
         ]
       },
       {
-        "name": "LAMM VINDALOO",
+        "name": "LAMM TIKKA MASALA",
         "category": "",
-        "description": "Lammköttgryta gjord av ingefära, kanel, röd chili, brun socker, curryblad och rödvin.",
+        "description": "Lammkött bräserad i kokos, grädde, paprika, tomat och spiskummin.",
         "price": "129 kr",
         "tags": [
           "indian",
-          "lamb",
-          "soup",
-          "drinks"
+          "lamb"
         ]
       },
       {
@@ -270,7 +278,7 @@
   },
   "CuckoosNestScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-25",
+    "last_scraped": "2026-12-28",
     "items": [
       {
         "name": "",
@@ -373,7 +381,7 @@
   },
   "MissFScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-25",
+    "last_scraped": "2026-12-28",
     "items": [
       {
         "name": "Lufttorkad skinka/mozzarella/pesto",
@@ -618,7 +626,7 @@
   },
   "BennePastabarScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-25",
+    "last_scraped": "2026-12-28",
     "items": [
       {
         "name": "SLOW TOMATO",
@@ -726,27 +734,16 @@
   },
   "BistrotScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-25",
+    "last_scraped": "2026-12-28",
     "items": [
       {
-        "name": "Veckans: Fläskfilé pasta",
+        "name": "Vegetarisk Mån-tors: Korean blomkål",
         "category": "Veckans",
-        "description": "Ostsås – Grönsaker – Tortiglioni – Grana padano – Rucola",
+        "description": "Kålsallad – Srirachamajonnäs – Jasminris – Koriander",
         "price": "130 kr",
         "tags": [
-          "italian",
-          "pork",
-          "pasta",
-          "drinks"
-        ]
-      },
-      {
-        "name": "Vegetarisk Mån-Tis: Tortellini",
-        "category": "Veckans",
-        "description": "Ostsås – Grönsaker – Grana padano – Rucola",
-        "price": "130 kr",
-        "tags": [
-          "vegetarian"
+          "vegetarian",
+          "salad"
         ]
       },
       {
@@ -762,30 +759,29 @@
         ]
       },
       {
-        "name": "Kalvfärsbiff",
+        "name": "Wallenbergare",
         "category": "Lunch",
-        "description": "Gräddsås – Sirapssauterad Kål – Lingon – Potatispuré",
+        "description": "Brynt smör – Lingon – Ärtor – Potatispuré",
         "price": "130 kr",
         "tags": [
-          "beef",
           "rootvegetables"
         ]
       },
       {
-        "name": "Pocherad fångst",
+        "name": "Pocherad Kolja",
         "category": "Lunch",
-        "description": "Bakad morot – Vitvinssås – Dillslungad Amandinepotatis",
+        "description": "Rödbetor – Kapris – Brynt smör – Dillkokt potatis",
         "price": "130 kr",
         "tags": [
-          "rootvegetables",
-          "drinks"
+          "fish",
+          "rootvegetables"
         ]
       }
     ]
   },
   "OishiiScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-25",
+    "last_scraped": "2026-12-28",
     "items": [
       {
         "name": "9 bitar",
@@ -1034,7 +1030,7 @@
   },
   "MasalaScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-25",
+    "last_scraped": "2026-12-28",
     "items": [
       {
         "name": "Varning: Dagens meny kan vara inaktuell",
@@ -1044,32 +1040,32 @@
         "tags": []
       },
       {
-        "name": "CHICKEN MURG MANGO",
+        "name": "MURG LUCKNOWI",
         "category": "",
-        "description": "Kycklingfilé med färsk koriander, mynta, grön Chil, kokosmjölk och mangopuré.",
+        "description": "Kycklingfilé tlagad med lök, tomat, ingefära, CN, kewra, rosenvatten och koriander",
         "price": "119 kr, takeaway 114 kr",
         "tags": [
-          "chicken",
-          "drinks"
+          "chicken"
         ]
       },
       {
-        "name": "LAMB PUNJABI CURRY",
+        "name": "ADRAKI LAMB DO PYAZA",
         "category": "",
-        "description": "En populär lammrätt i en sås av lök, tomat, paprika, ingefära, koriander och grön chili.",
+        "description": "Lammrostbift, lagas med rödlök, ingefära, chili, citron och indiska \"Panch phoron\" (fem kryddor).",
+        "price": "119 kr, takeaway 114 kr",
+        "tags": [
+          "lamb",
+          "soup"
+        ]
+      },
+      {
+        "name": "PUDINA CHANA MASALA",
+        "category": "",
+        "description": "Kikärtsgryta med mynta. och currysås, garnerad med friterad lök.",
         "price": "119 kr, takeaway 114 kr",
         "tags": [
           "indian",
-          "lamb"
-        ]
-      },
-      {
-        "name": "BAINGAN MIRCH MASALA",
-        "category": "",
-        "description": "En traditionell maträtt med aubergine, paprika, tomat, kryddor, örter och koriander.",
-        "price": "119 kr, takeaway 114 kr",
-        "tags": [
-          "indian"
+          "soup"
         ]
       },
       {
@@ -1306,7 +1302,7 @@
   },
   "GansuScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-25",
+    "last_scraped": "2026-12-28",
     "items": [
       {
         "name": "A1 - 12st Dumplings i Biffsoppa (Fläsk)",
@@ -1514,7 +1510,7 @@
   },
   "TheSocialScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-25",
+    "last_scraped": "2026-12-28",
     "items": [
       {
         "name": "Lunchmeny kommer snart",
@@ -1733,7 +1729,7 @@
   },
   "AlkemistenScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-25",
+    "last_scraped": "2026-12-28",
     "items": [
       {
         "name": "Vegetarisk lunchmeny",
@@ -1757,7 +1753,7 @@
   },
   "EncounterAsianScraper": {
     "day": "monday",
-    "last_scraped": "2026-12-25",
+    "last_scraped": "2026-12-28",
     "items": [
       {
         "name": "vanlig 10 bitar",

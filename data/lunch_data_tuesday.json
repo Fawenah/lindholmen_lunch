@@ -1,7 +1,7 @@
 {
   "KooperativetScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-25",
+    "last_scraped": "2026-12-28",
     "items": [
       {
         "name": "Caesarsallad",
@@ -36,22 +36,25 @@
         ]
       },
       {
-        "name": "Kooperativets juliga tisdags Grill",
+        "name": "Kooperativets Biffstroganoff med bryntachampinjoner toppad med syrad grädde och persilja serveras med krämigtpotatismos",
         "category": "Kött",
-        "description": "kolgrillad gårdsgris, pommes & bea så klart!!",
+        "description": "",
         "price": "130 kr",
         "tags": [
-          "pork",
+          "indian",
+          "beef",
           "rootvegetables"
         ]
       },
       {
-        "name": "Bakad kolja serveras med krossad potatis, gräslöksvelote, samt citron och örter",
+        "name": "Fisk & skaldjursgryta serveras meddillkokt potatis, saffransaioli, skaldjur och krutonger",
         "category": "Fisk",
         "description": "",
         "price": "130 kr",
         "tags": [
           "fish",
+          "seafood",
+          "soup",
           "rootvegetables"
         ]
       },
@@ -63,14 +66,11 @@
         "tags": []
       },
       {
-        "name": "Friterade kyckling Dumplings i krämig rödcurry smaksatt med limeblad serveras med grillad pak chuy och jasminris & koriander",
+        "name": "STÄNGT",
         "category": "East Asia",
         "description": "",
         "price": "130 kr",
-        "tags": [
-          "chicken",
-          "dumplings"
-        ]
+        "tags": []
       },
       {
         "name": "Kooperativets klassiska Butter Chicken",
@@ -86,13 +86,16 @@
         ]
       },
       {
-        "name": "Friterade vegetariska Dumplings i krämig rödcurry smaksatt med limeblad serveras med grillad pak chuy och jasminris & koriander",
+        "name": "Kooperativets klassiska Butter Halloumi",
         "category": "Vegetarisk",
-        "description": "",
+        "description": "indisk gryta med friterad halloumi serveras med rostad mandel, koriander, Naan samt feffakräm 1/5",
         "price": "130 kr",
         "tags": [
+          "indian",
           "vegetarian",
-          "dumplings"
+          "soup",
+          "bread",
+          "nuts_seeds"
         ]
       }
     ]
@@ -202,23 +205,27 @@
   },
   "BombayBistroScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-25",
+    "last_scraped": "2026-12-28",
     "items": [
       {
-        "name": "LEMON PEPPER CHICKEN",
+        "name": "CHICKEN BHUNA",
         "category": "",
-        "description": "Kycklingfile tillagad med citron, svartpepper, koriander och kokos.",
+        "description": "Kryddig kycklinggryta med rödlok, chill, tomat, kryddnejlika, koriander och curryblad.",
         "price": "129 kr",
         "tags": [
-          "chicken"
+          "chicken",
+          "soup"
         ]
       },
       {
-        "name": "BHURANI BEEF CURRY",
+        "name": "BEEF ROGAN JOSH",
         "category": "",
-        "description": "Oxkött i en kryddig currysås som består av roasted vitlök, tomat, lök, ingefära och grön chili.",
+        "description": "Oxköttgryta tillagad med lök, tomat, kardemumma, rosvatten och yoghurt.",
         "price": "129 kr",
-        "tags": []
+        "tags": [
+          "indian",
+          "soup"
+        ]
       },
       {
         "name": "TIKKA MASALA",
@@ -262,7 +269,7 @@
   },
   "CuckoosNestScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-25",
+    "last_scraped": "2026-12-28",
     "items": [
       {
         "name": "",
@@ -365,7 +372,7 @@
   },
   "MissFScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-25",
+    "last_scraped": "2026-12-28",
     "items": [
       {
         "name": "Lufttorkad skinka/mozzarella/pesto",
@@ -610,7 +617,7 @@
   },
   "BennePastabarScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-25",
+    "last_scraped": "2026-12-28",
     "items": [
       {
         "name": "SLOW TOMATO",
@@ -718,27 +725,16 @@
   },
   "BistrotScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-25",
+    "last_scraped": "2026-12-28",
     "items": [
       {
-        "name": "Veckans: Fläskfilé pasta",
+        "name": "Vegetarisk Mån-tors: Korean blomkål",
         "category": "Veckans",
-        "description": "Ostsås – Grönsaker – Tortiglioni – Grana padano – Rucola",
+        "description": "Kålsallad – Srirachamajonnäs – Jasminris – Koriander",
         "price": "130 kr",
         "tags": [
-          "italian",
-          "pork",
-          "pasta",
-          "drinks"
-        ]
-      },
-      {
-        "name": "Vegetarisk Mån-Tis: Tortellini",
-        "category": "Veckans",
-        "description": "Ostsås – Grönsaker – Grana padano – Rucola",
-        "price": "130 kr",
-        "tags": [
-          "vegetarian"
+          "vegetarian",
+          "salad"
         ]
       },
       {
@@ -754,30 +750,31 @@
         ]
       },
       {
-        "name": "Schnitzel",
+        "name": "Korean Fried chicken",
         "category": "Lunch",
-        "description": "Bearnaisesås – Pommes – Franska ärtor",
+        "description": "Kålsallad – Srirachamajonnäs – Jasminris – Koriander",
         "price": "130 kr",
         "tags": [
-          "schnitzel",
-          "rootvegetables"
+          "chicken",
+          "salad"
         ]
       },
       {
-        "name": "Halstrad Kolja",
+        "name": "Pocherad Kolja",
         "category": "Lunch",
-        "description": "Rucolakräm – Bakad tomat – Rostad potatis – Friterad palsternacka",
+        "description": "Vitvinssås – Fänkålscrudité – Potatispuré",
         "price": "130 kr",
         "tags": [
           "fish",
-          "rootvegetables"
+          "rootvegetables",
+          "drinks"
         ]
       }
     ]
   },
   "OishiiScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-25",
+    "last_scraped": "2026-12-28",
     "items": [
       {
         "name": "9 bitar",
@@ -1026,7 +1023,7 @@
   },
   "MasalaScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-25",
+    "last_scraped": "2026-12-28",
     "items": [
       {
         "name": "Varning: Dagens meny kan vara inaktuell",
@@ -1036,32 +1033,35 @@
         "tags": []
       },
       {
-        "name": "JARDALO MURG",
+        "name": "MURG HARA MASALA",
         "category": "",
-        "description": "Kycklingfilé med aprikos, kanel, chili, lök, ingefära och currysås.",
+        "description": "Örtkryddad kyckingfilégryta med färsk koriander, bockhornsklöver, basilika och grön chili kokosmjölk.",
         "price": "119 kr, takeaway 114 kr",
         "tags": [
           "indian",
-          "chicken"
+          "soup",
+          "drinks"
         ]
       },
       {
-        "name": "LAMB KADHAI",
+        "name": "GOAN FISH CURRY",
         "category": "",
-        "description": "Lammrostbiff lagad med lök, ingefära, peppar, chili och koriander.",
+        "description": "Laxfilé i en väldoftande kokosmjölkagryta med vitlök, svarta senapsfrön, koriander, tamarind och curryblad.",
         "price": "119 kr, takeaway 114 kr",
         "tags": [
-          "beef",
-          "lamb"
+          "fish",
+          "soup",
+          "drinks"
         ]
       },
       {
-        "name": "MUTTER PANEER",
+        "name": "PANEER MAKHANI",
         "category": "",
-        "description": "Hemlagad indisk färskost i krämig sås av lök, tomat och gröna ärtor.",
+        "description": "Krämig tomatgryta, indisk färskost, smaksatt med ingefära, vitlök och garam masala.",
         "price": "119 kr, takeaway 114 kr",
         "tags": [
-          "indian"
+          "indian",
+          "soup"
         ]
       },
       {
@@ -1298,7 +1298,7 @@
   },
   "GansuScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-25",
+    "last_scraped": "2026-12-28",
     "items": [
       {
         "name": "A1 - 12st Dumplings i Biffsoppa (Fläsk)",
@@ -1506,7 +1506,7 @@
   },
   "TheSocialScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-25",
+    "last_scraped": "2026-12-28",
     "items": [
       {
         "name": "Lunchmeny kommer snart",
@@ -1725,7 +1725,7 @@
   },
   "AlkemistenScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-25",
+    "last_scraped": "2026-12-28",
     "items": [
       {
         "name": "Vegetarisk lunchmeny",
@@ -1749,7 +1749,7 @@
   },
   "EncounterAsianScraper": {
     "day": "tuesday",
-    "last_scraped": "2026-12-25",
+    "last_scraped": "2026-12-28",
     "items": [
       {
         "name": "vanlig 10 bitar",
