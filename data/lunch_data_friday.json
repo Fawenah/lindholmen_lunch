@@ -1,68 +1,104 @@
 {
   "KooperativetScraper": {
     "day": "friday",
-    "last_scraped": "2026-12-29",
+    "last_scraped": "2026-12-30",
     "items": [
       {
-        "name": "STÄNGT",
+        "name": "Caesarsallad",
         "category": "Sallader",
-        "description": "GOD JUL!",
+        "description": "Romansallad toppad med kyckling & bacon, serveras med caesardressing, riven grana padano, sardeller samt krutonger",
         "price": "130 kr",
         "tags": [
+          "chicken",
+          "pork",
           "salad"
         ]
       },
       {
-        "name": "STÄNGT",
+        "name": "Kooperativets”Tantanmen” Ramen Kryddad med chili & sesambuljong, serveras med odonnudlar, malen kycklingfärs, grillad pak choi samt bakad ägg och koriander",
         "category": "Veckans Special",
-        "description": "GOD JUL!",
-        "price": "130 kr",
-        "tags": []
-      },
-      {
-        "name": "STÄNGT",
-        "category": "Kött",
-        "description": "GOD JUL!",
-        "price": "130 kr",
-        "tags": []
-      },
-      {
-        "name": "STÄNGT",
-        "category": "Fisk",
-        "description": "GOD JUL!",
+        "description": "",
         "price": "130 kr",
         "tags": [
-          "fish"
+          "japanese",
+          "chicken",
+          "soup"
         ]
       },
       {
-        "name": "STÄNGT",
-        "category": "Världen",
-        "description": "GOD JUL!",
-        "price": "130 kr",
-        "tags": []
-      },
-      {
-        "name": "STÄNGT",
-        "category": "East Asia",
-        "description": "GOD JUL!",
-        "price": "130 kr",
-        "tags": []
-      },
-      {
-        "name": "STÄNGT",
-        "category": "Indiskt",
-        "description": "GOD JUL!",
-        "price": "130 kr",
-        "tags": []
-      },
-      {
-        "name": "STÄNGT",
-        "category": "Vegetarisk",
-        "description": "GOD JUL!",
+        "name": "Kooperativets”Tantanmen” Ramen Kryddad med chili & sesambuljong, serveras med odonnudlar, tofu, grillad pak choi samt bakad ägg och koriander",
+        "category": "Veckans Special",
+        "description": "",
         "price": "130 kr",
         "tags": [
-          "vegetarian"
+          "japanese",
+          "vegetarian",
+          "soup"
+        ]
+      },
+      {
+        "name": "Fredagsgrillen",
+        "category": "Kött",
+        "description": "Kolgrillad kalvrostbiff med pommes & bea såklart",
+        "price": "130 kr",
+        "tags": [
+          "beef",
+          "rootvegetables"
+        ]
+      },
+      {
+        "name": "Havets Wallenbergare serveras med potatismos, skaldjursröra samt citron och örter",
+        "category": "Fisk",
+        "description": "",
+        "price": "130 kr",
+        "tags": [
+          "fish",
+          "seafood",
+          "rootvegetables"
+        ]
+      },
+      {
+        "name": "”Steak Sandwich”",
+        "category": "Världen",
+        "description": "16h rökt gårdsgris pårostat surdegsbröd toppad med brynt lök, svartpepparmajonnäs & krämig svampsås samt frasiga parmesan pommes",
+        "price": "130 kr",
+        "tags": [
+          "pork",
+          "bread",
+          "rootvegetables"
+        ]
+      },
+      {
+        "name": "Nasigoreng",
+        "category": "East Asia",
+        "description": "Stekt ris smaksatt med Sambal oelek & soja toppad med pankofriterade räkor & grillad kyckling bakat ägg samt stekta grönsaker & koriander",
+        "price": "130 kr",
+        "tags": [
+          "beef",
+          "chicken",
+          "seafood"
+        ]
+      },
+      {
+        "name": "Indien dirty fries",
+        "category": "Indiskt",
+        "description": "friterad kyckling på frasiga pommes smaksatta med tandoori, kachumbersallad samt majonnäs smaksatt med grön chili & mynta samt koriander",
+        "price": "130 kr",
+        "tags": [
+          "indian",
+          "chicken",
+          "salad",
+          "rootvegetables"
+        ]
+      },
+      {
+        "name": "Nasigoreng",
+        "category": "Vegetarisk",
+        "description": "Stekt ris smaksatt med Sambal oelek & soja toppad med friterad tofu, bakat ägg samt stekta grönsaker & koriander",
+        "price": "130 kr",
+        "tags": [
+          "vegetarian",
+          "beef"
         ]
       }
     ]
@@ -128,7 +164,7 @@
   },
   "BombayBistroScraper": {
     "day": "friday",
-    "last_scraped": "2026-12-29",
+    "last_scraped": "2026-12-30",
     "items": [
       {
         "name": "CHICKEN TIKKA",
@@ -195,7 +231,7 @@
   },
   "CuckoosNestScraper": {
     "day": "friday",
-    "last_scraped": "2026-12-29",
+    "last_scraped": "2026-12-30",
     "items": [
       {
         "name": "",
@@ -314,7 +350,7 @@
   },
   "MissFScraper": {
     "day": "friday",
-    "last_scraped": "2026-12-29",
+    "last_scraped": "2026-12-30",
     "items": [
       {
         "name": "Lufttorkad skinka/mozzarella/pesto",
@@ -559,7 +595,7 @@
   },
   "BennePastabarScraper": {
     "day": "friday",
-    "last_scraped": "2026-12-29",
+    "last_scraped": "2026-12-30",
     "items": [
       {
         "name": "SLOW TOMATO",
@@ -667,16 +703,26 @@
   },
   "BistrotScraper": {
     "day": "friday",
-    "last_scraped": "2026-12-29",
+    "last_scraped": "2026-12-30",
     "items": [
       {
-        "name": "Vegetarisk Mån-tors: Korean blomkål",
+        "name": "Vegetarisk Mån-Tis: Gnocchi",
         "category": "Veckans",
-        "description": "Kålsallad – Srirachamajonnäs – Jasminris – Koriander",
+        "description": "Pesto – Tomat – Grana padano – Rucola",
+        "price": "130 kr",
+        "tags": [
+          "italian",
+          "vegetarian"
+        ]
+      },
+      {
+        "name": "Vegetarisk Tor– fre: Pannoumiburgare",
+        "category": "Veckans",
+        "description": "",
         "price": "130 kr",
         "tags": [
           "vegetarian",
-          "salad"
+          "burger"
         ]
       },
       {
@@ -692,9 +738,32 @@
         ]
       },
       {
-        "name": "Stängt",
+        "name": "Nattbakat högrev",
         "category": "Lunch",
-        "description": "God jul",
+        "description": "Kantarellrisotto – Rödvinssky – Rucola& Rödlök",
+        "price": "130 kr",
+        "tags": [
+          "italian",
+          "beef",
+          "drinks"
+        ]
+      },
+      {
+        "name": "Laxfärsbiff",
+        "category": "Lunch",
+        "description": "Hollandaise – Gurka & rädissallad – Rostad potatis",
+        "price": "130 kr",
+        "tags": [
+          "beef",
+          "fish",
+          "salad",
+          "rootvegetables"
+        ]
+      },
+      {
+        "name": "God jul",
+        "category": "Lunch",
+        "description": "",
         "price": "130 kr",
         "tags": []
       }
@@ -702,7 +771,7 @@
   },
   "OishiiScraper": {
     "day": "friday",
-    "last_scraped": "2026-12-29",
+    "last_scraped": "2026-12-30",
     "items": [
       {
         "name": "9 bitar",
@@ -951,7 +1020,7 @@
   },
   "MasalaScraper": {
     "day": "friday",
-    "last_scraped": "2026-12-29",
+    "last_scraped": "2026-12-30",
     "items": [
       {
         "name": "Varning: Dagens meny kan vara inaktuell",
@@ -1222,7 +1291,7 @@
   },
   "GansuScraper": {
     "day": "friday",
-    "last_scraped": "2026-12-29",
+    "last_scraped": "2026-12-30",
     "items": [
       {
         "name": "A1 - 12st Dumplings i Biffsoppa (Fläsk)",
@@ -1430,7 +1499,7 @@
   },
   "TheSocialScraper": {
     "day": "friday",
-    "last_scraped": "2026-12-29",
+    "last_scraped": "2026-12-30",
     "items": [
       {
         "name": "Lunchmeny kommer snart",
@@ -1649,7 +1718,7 @@
   },
   "AlkemistenScraper": {
     "day": "friday",
-    "last_scraped": "2026-12-29",
+    "last_scraped": "2026-12-30",
     "items": [
       {
         "name": "Vegetarisk lunchmeny",
@@ -1673,7 +1742,7 @@
   },
   "EncounterAsianScraper": {
     "day": "friday",
-    "last_scraped": "2026-12-29",
+    "last_scraped": "2026-12-30",
     "items": [
       {
         "name": "vanlig 10 bitar",
